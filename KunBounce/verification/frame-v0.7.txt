@@ -1,0 +1,12 @@
+Actual app with silent SoundPlayer and a 650ms first-load delay; panel open; no user settings written.
+Bubble draw=1.9ms present=7.1ms show=0.3ms 哎哟！中分差点变偏分！
+Bubble draw=1.3ms present=0.3ms show=0.0ms 这球有点不讲鸡德。
+Bubble draw=2.1ms present=0.9ms show=0.0ms 我没躲，是球太热情。
+Bubble draw=1.7ms present=1.2ms show=0.1ms 你干嘛～
+Bubble draw=1.9ms present=0.7ms show=0.0ms 空心入网！坤坤安排一段才艺。
+free flight event: 0.0ms
+free flight tick max=32.0ms mean=4.9ms including message pump max=124.6ms
+character hit event: 3.2ms
+character hit tick max=12.7ms mean=2.8ms including message pump max=12.8ms
+score talent event: 0.6ms
+score talent tick max=15.7ms mean=4.9ms including message pump max=15.8ms

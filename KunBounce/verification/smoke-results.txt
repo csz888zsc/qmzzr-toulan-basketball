@@ -1,0 +1,27 @@
+﻿PASS  Settings panel opens by default and stays on top
+PASS  Desktop sprites and settings window created
+PASS  Embedded voice pack loaded without network access
+PASS  Native alpha hit-testing: center interactive, blank corner passes through
+PASS  Showing a sprite preserves the foreground window
+PASS  Live message loop advances ball physics
+PASS  Pause is preserved across settings open/close
+PASS  Hide removes ball, character, court and drag handle
+PASS  Restore clears velocity and find-ball recovers off-screen coordinates
+PASS  Light, heavy and three-hit reactions choose the correct sprite states
+PASS  Court decoration passes clicks through while its drag handle remains interactive
+PASS  Live hoop entry updates score and streak without duplicate points
+PASS  Hoop toggle removes both graphics and collision target
+PASS  Hoop drag moves collider and handle together and releases capture
+PASS  Character talent starts in free play
+PASS  Voice box displays all catalog entries, durations and per-clip controls
+PASS  Favorite button and favorites-only category update the voice list
+PASS  Instant hide closes voice box, settings and all court windows
+PASS  Opening introduction starts once per launch and runs for its real clip duration
+PASS  Every basket and first miss request talent even while the opening is playing
+PASS  A single talent interaction plays exactly one clip with no automatic follow-up
+PASS  Muted results animate silently and hiding clears both performance and queued voices
+PASS  Physics continues while the default settings panel remains open
+PASS  Recover, talent and continue buttons keep the panel open
+PASS  Enlarged context menu renders with comfortable item padding
+PASS  Ball keeps moving during a simulated full voice performance with panel open
+PASS  Hide and restore also restore the persistent settings panel

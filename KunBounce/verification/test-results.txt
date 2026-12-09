@@ -1,0 +1,60 @@
+﻿PASS  Tap produces a small upward impulse
+PASS  Charge increases then saturates
+PASS  Drag overrides charge and retains directional velocity
+PASS  Returning pointer to origin does not re-enter charge
+PASS  Stopped drag releases with zero velocity
+PASS  Throw velocity is capped
+PASS  Cancel clears interaction state
+PASS  High-speed motion stays inside every world boundary
+PASS  Ball eventually sleeps without repeated floor impacts
+PASS  Fast character hit reflects and is not duplicated
+PASS  Release from character overlap separates without feedback
+PASS  NaN and infinite values recover
+PASS  Character near screen edge cannot trap a recovered ball
+PASS  Negative desktop coordinates are valid
+PASS  Physics scales with display size
+PASS  Preferences save atomically and recover from invalid XML
+PASS  Artwork has alpha-transparent corners and opaque centers
+PASS  Voice cooldown prevents overlaps and rapid replay
+PASS  Explicit preview can restart while hide clears all playback state
+PASS  Every catalog voice is embedded valid short PCM WAV
+PASS  Malformed voice data is rejected
+PASS  Reference-style chicken has four distinct embedded expressions
+PASS  Basketball no longer contains cartoon white eyes
+PASS  Downward clean entry scores exactly once
+PASS  Upward entry and side entry never award points
+PASS  Scoring interpolates a fast horizontal crossing
+PASS  Hardware contact differentiates ordinary baskets from swishes
+PASS  Miss resets streak, preserves best and resolves once
+PASS  Cancel, disable and reset never create phantom points
+PASS  Integrated substepped physics scores a falling basket
+PASS  Fast ball cannot tunnel through backboard or rim
+PASS  Floor ends attempt before a rebound can score
+PASS  Negative-screen and high-DPI baskets score correctly
+PASS  Voice selection honors disabling, favorites and no consecutive repeats
+PASS  Voice IDs are unique and intensity never overlaps playback
+PASS  New preferences roundtrip and legacy XML inherits defaults
+PASS  Court artwork and celebration preserve transparent margins
+PASS  Voice rotation covers every enabled scene clip before repeating
+PASS  Disabled programs are excluded and single enabled program remains playable
+PASS  Busy reactions queue with priority, bounded capacity and coalescing
+PASS  Stale queued events expire and stop clears all pending speech
+PASS  Natural playback stays intact and next clip starts after completion
+PASS  Startup selects the original-recording introduction, not a random syllable
+PASS  Only standalone recordings are catalogued and embedded
+PASS  Every automatic scene has an enabled standalone choice
+PASS  Character-top resting contacts roll free at all tested scales
+PASS  Exact rim and backboard-top balance no longer traps basketball
+PASS  Contact release leaves floor sleep and free-flight apex unchanged
+PASS  Normal fast contacts do not receive artificial release impulses
+PASS  Slow sound loading cannot block collision physics, stop or voice requests
+PASS  One voice completes naturally, rejects bounces and never auto-repeats
+PASS  Rapid previews keep only newest pending clip and cancel stale loads
+PASS  Stop cancels an in-flight load and later playback still works
+PASS  Audio device failure releases busy state and next request recovers
+PASS  Exit does not wait for a blocked audio device
+PASS  Slow caption drawing does not block request, poll or cancellation
+PASS  Caption renderer discards old work and publishes only newest image
+PASS  Drawing failure does not stop subsequent caption updates
+
+58 checks passed; 0 failed.

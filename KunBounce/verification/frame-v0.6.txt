@@ -1,0 +1,20 @@
+SLOW DRAWSTRING 2012.8078
+slow draw 2033.2114
+slow present 2056.1621
+Bubble draw=2.3ms present=1.6ms show=0.1ms 哎哟！中分差点变偏分！
+Bubble draw=2.3ms present=1.5ms show=0.3ms 这球有点不讲鸡德。
+Bubble draw=4.6ms present=2.8ms show=0.1ms 我没躲，是球太热情。
+Bubble draw=2.8ms present=1.3ms show=0.1ms 你干嘛～
+Bubble draw=2.9ms present=1.2ms show=0.4ms 空心入网！坤坤安排一段才艺。
+free flight event: 0.0ms
+free flight tick max=51.9ms mean=6.7ms
+hit ReactVoice 0.8576
+hit Say 3.8892
+hit PlaySound 3.9129
+character hit event: 6.3ms
+character hit tick max=15.9ms mean=3.8ms
+SLOW DRAWSTRING 2013.7555
+slow draw 2014.7681
+slow present 2015.8621
+score talent event: 2017.1ms
+score talent tick max=22.1ms mean=4.5ms

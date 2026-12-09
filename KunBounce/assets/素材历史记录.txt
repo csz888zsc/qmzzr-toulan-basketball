@@ -1,0 +1,68 @@
+坤式弹弹球 v0.2–v0.4 · 素材历史记录（不代表本版素材目录）
+================================
+本文保留角色生成提示词和旧版处理历史。本文提到的串烧、单字拼接及旧版音频目录不随 v0.5 发行。
+当前实际收录与来源以“素材说明.txt”和 audio-sources-v5.json 为准。
+
+角色图
+------
+参考：本次对话中用户提供的银灰中分、小黄鸡、红脸颊、黑色背带装截图。
+生成方式：内置 imagegen 图像工具，根据参考图生成透明四格表情图，再移除背后的篮球。
+交付素材：chicken-sprites.png。
+四格顺序：左上待机、右上轻碰、左下重击、右下连续受击破防。
+运行时等比例渲染透明素材，保留原始 Alpha；没有使用原截图的背景、播放按钮或黑边。
+篮球：在原项目绘图代码中改为橙色球体与粗黑球纹，保留挤压、旋转和弹跳。
+
+首次生成提示词
+--------------
+Use case: stylized-concept. Asset type: transparent 2x2 sprite sheet for an existing Windows desktop toy. Reference image is the exact character identity and style reference, not an image to paste. Create ONE square 1024x1024 PNG sprite sheet with real alpha transparency, with FOUR identical-scale full-body versions of this SAME meme cartoon chicken. Strict regular 2 by 2 grid of equal 512x512 cells, no grid lines. Each character centered in its cell at x=256 or 768, matching feet baseline y=480 or 992; entire body and hair within 440x460 bounds with transparent margins so neighboring cells never touch. Match the reference closely: very large rounded YELLOW chick head, HUGE white eyes with thick black rims, black pupils, center-parted SILVER GREY bob hair with thick BLACK outlines and pale lavender highlight strokes, intense circular RED cheeks, broad ORANGE ducklike beak, black shirt and black overalls with SILVER GREY suspenders. Small stocky body, tiny yellow wings/hands, short orange feet. Head approximately 65 percent of height. Bold uneven hand-drawn meme line art, flat vivid colors, 2D sticker look, not 3D or painterly. Top-left: smug relaxed face, both hands at sides. Top-right: annoyed side-eye and slightly open beak, one hand akimbo. Bottom-left: bonked expression, X eyes and open surprised beak, wings out. Bottom-right: dramatically upset/comically crying with big watery eyes, both hands holding sides of head. Maintain EXACT same hair shape, outfit, proportions and anchors between all four. Do not draw basketballs, captions, speech balloons, text, numbers, watermark, scene, shadow, colored background, checkerboard texture, video play triangle, black bars or screenshot framing. Transparent background is critical.
+
+最终修订提示词
+--------------
+Edit the previous 2x2 transparent sprite sheet of the silver center-parted hair yellow meme chicken. Precisely REMOVE THE ORANGE BASKETBALL BEHIND EACH OF THE FOUR CHARACTERS. There must be NO basketball or orange circle behind any shoulder or body. Keep the grey hair, red cheeks, big eyes, orange beak, black clothes with silver suspenders, the four different expressions, transparent background and 2x2 equal grid. Reconstruct natural small yellow wing/arm/body silhouettes where the basketball was removed. Keep ALL FOUR CHARACTERS complete and aligned at same scale with comfortable transparent margins in each quadrant. No text or grid. Everything else unchanged. This sheet is for animated desktop sprites, and the basketball is a SEPARATE interactive object drawn in code.
+
+语音来源
+--------
+素材合集：鸡乐盒 / Jilehe
+项目：https://github.com/lyryblog/Jilehe
+公开示例站：https://jilehe.netlify.app/
+下载日期：2026-12-08
+
+“你干嘛”：https://jilehe.netlify.app/res/ngm.mp3
+“哎哟”：https://jilehe.netlify.app/res/ay.mp3
+“你好烦”：https://jilehe.netlify.app/res/nhf.mp3
+
+处理：转换为 22050 Hz、单声道、16-bit PCM WAV；进行响度统一。
+light.wav 为“你干嘛”；combo.wav 为“你好烦”。
+heavy.wav 将“哎哟”和“你干嘛”依次拼接，是本地组合片段。
+没有合成或克隆真人声音，也没有加入完整歌曲。
+角色图与全部 WAV 已嵌入 exe，运行时不访问网络。
+
+v0.3 新增语音
+-------------
+仍来自上述 Jilehe 合集；具体原始链接及处理记录见 audio-sources-v3.json。
+新增 23 个短样本：j、n、t、m、ca、jump、rp、lq、wzdsn、aiya、hahaha、ma、mck、aa、whaha、like、qm、djh、ws、kunkun、hh、ay、ngmhhy。
+新增 talent.wav：将 ca／jump／rp／lq 各补齐为 0.6 秒后顺序拼接，与四拍动作对应。
+新增 jntm.wav：将 j／n／t／m 单字顺序拼接为“鸡你太美”短句，界面标注为拼接版。
+合计 28 段，包含原有 3 段、上述 23 个短样本及 2 个本地组合。
+格式统一为 22050 Hz 单声道 16-bit PCM；原始新增片段最长 3.89 秒。
+篮筐、篮网、计分牌、庆祝装饰由本项目绘图代码生成。
+
+v0.4 新增录音与节目
+------------------
+角色显示名统一为“坤坤”，沿用原银发卡通形象。
+现成录音素材库：https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/tree/main/蔡徐坤/无背景音乐的声音
+通过公开镜像 hf-mirror.com 下载，具体原始文件链接与拼接清单见 audio-sources-v4.json。
+选用：全民制作人们大家好；我是练习时长两年半的个人练习生蔡徐坤；到我了吗；即使他打到了我的脸我还是会爱他；太好玩。
+前两段构成开场的自我介绍，再接已有才艺短音；后三段加入短句库。
+show_intro.wav 为 8.49 秒开场。
+show_talent.wav 为 9.05 秒唱跳 rap 篮球串烧。
+show_score.wav 为 10.40 秒进球庆祝串烧。
+show_miss.wav 为 12.71 秒投丢才艺串烧。
+show_rap.wav 为 12.81 秒节奏串烧。
+新增节目使用现成片段拼接，片段间隔 160ms；没有声音克隆、变声或合成台词。
+当前共 36 个可试听音频：5 段长节目及 31 段短句／单字，界面分别标注类型与时长。
+
+使用范围
+--------
+上游项目将音频标注为网络收集、请勿商用；此次集成用于用户的本地个人娱乐原型。
+公开发行或商用前需确认参考形象及录音片段的相应授权。

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "practice",
+    "source": "https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/blob/main/%E8%94%A1%E5%BE%90%E5%9D%A4/%E6%97%A0%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90%E7%9A%84%E5%A3%B0%E9%9F%B3/%E6%88%91%E6%98%AF%E7%BB%83%E4%B9%A0%E6%97%B6%E9%95%BF%E4%B8%A4%E5%B9%B4%E5%8D%8A%E7%9A%84%E4%B8%AA%E4%BA%BA%E7%BB%83%E4%B9%A0%E7%94%9F%E8%94%A1%E5%BE%90%E5%9D%A4.wav",
+    "seconds": 3.0882539682539685,
+    "sha256": "4c691b3262224fb978aab10b695dacb223b6972596840d9e315c6b471944a82b",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "greeting",
+    "source": "https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/blob/main/%E8%94%A1%E5%BE%90%E5%9D%A4/%E6%97%A0%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90%E7%9A%84%E5%A3%B0%E9%9F%B3/%E5%85%A8%E6%B0%91%E5%88%B6%E4%BD%9C%E4%BA%BA%E4%BB%AC%E5%A4%A7%E5%AE%B6%E5%A5%BD.wav",
+    "seconds": 1.207437641723356,
+    "sha256": "e3955b624e936fab5b419c55f2095f02678f30b26e342367dcb076bae3ac340d",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "turn",
+    "source": "https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/blob/main/%E8%94%A1%E5%BE%90%E5%9D%A4/%E6%97%A0%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90%E7%9A%84%E5%A3%B0%E9%9F%B3/%E5%88%B0%E6%88%91%E4%BA%86%E5%90%97.wav",
+    "seconds": 0.8126984126984127,
+    "sha256": "64c8045bd951133ddf841d0c92a3b5f5e9bd8ec650279ced5a18c301ffd938ed",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "face",
+    "source": "https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/blob/main/%E8%94%A1%E5%BE%90%E5%9D%A4/%E6%97%A0%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90%E7%9A%84%E5%A3%B0%E9%9F%B3/%E5%8D%B3%E4%BD%BF%E4%BB%96%E6%89%93%E5%88%B0%E4%BA%86%E6%88%91%E7%9A%84%E8%84%B8%E6%88%91%E8%BF%98%E6%98%AF%E4%BC%9A%E7%88%B1%E4%BB%96.wav",
+    "seconds": 2.066575963718821,
+    "sha256": "2b2adcfa578480449231379622717212eacbc0f114eeb0a58fb8e294988bbd43",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "fun",
+    "source": "https://huggingface.co/datasets/hello2mao/Chinese_Audio_Resource/blob/main/%E8%94%A1%E5%BE%90%E5%9D%A4/%E6%97%A0%E8%83%8C%E6%99%AF%E9%9F%B3%E4%B9%90%E7%9A%84%E5%A3%B0%E9%9F%B3/%E5%A4%AA%E5%A5%BD%E7%8E%A9.wav",
+    "seconds": 0.7430385487528345,
+    "sha256": "cd09eb9d79f3f76d2bffa86d0dc854f97faec3005af8833d39c131fa37439e80",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "light",
+    "source": "https://jilehe.netlify.app/res/ngm.mp3",
+    "seconds": 1.6457142857142857,
+    "sha256": "b0654f32140df61eb71cd2f5ac9f103f10fc1e60c66230ed4ed9169938f133a5",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "combo",
+    "source": "https://jilehe.netlify.app/res/nhf.mp3",
+    "seconds": 1.4106122448979592,
+    "sha256": "17d15b3f137e2c0a37be1f82657b00f2592ec7a9cf10ec816c92490011bf0c47",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "ay",
+    "source": "https://jilehe.netlify.app/res/ay.mp3",
+    "seconds": 0.6791836734693878,
+    "sha256": "fda9b4c662a6765ed5c18c5cf47a72054100eca68789976a509c074dae23a69c",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "aiya",
+    "source": "https://jilehe.netlify.app/res/aiya.mp3",
+    "seconds": 1.6979591836734693,
+    "sha256": "5ee3bb383512e8dc254e7929d0d6e7bb04516bdcdbbf432b4033de2e0c99ca5c",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "aa",
+    "source": "https://jilehe.netlify.app/res/aa.mp3",
+    "seconds": 1.9853061224489796,
+    "sha256": "1a37ba3675aa0bc35af1606f958dbaa44ce72be7c4cbdb69b4ba23cdfdbe7016",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "wzdsn",
+    "source": "https://jilehe.netlify.app/res/wzdsn.mp3",
+    "seconds": 1.253877551020408,
+    "sha256": "784254ef4941094d57ae253a666a2b53ea2ce9d2aa787fbfdcd1563728dcbfa2",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "hahaha",
+    "source": "https://jilehe.netlify.app/res/hahaha.mp3",
+    "seconds": 0.7575510204081632,
+    "sha256": "ce9978ad48bbb8fbe3e75fb79a20361f1c196a0293fd574aa1ad7f957e8db0cc",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "hh",
+    "source": "https://jilehe.netlify.app/res/hh.mp3",
+    "seconds": 1.123265306122449,
+    "sha256": "d180b2ae5f3499327ef7a75f22c227321434c81e730a23f57c6e209020f4b2ad",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "whaha",
+    "source": "https://jilehe.netlify.app/res/whaha.mp3",
+    "seconds": 1.7890249433106575,
+    "sha256": "87bf4d9d5f69567341a187568e6b387e3d88f1c9459a9e6280d790ad67969402",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  },
+  {
+    "id": "mck",
+    "source": "https://jilehe.netlify.app/res/mck.mp3",
+    "seconds": 0.6008163265306122,
+    "sha256": "72dbfe19de94d3b924fe894744078029d50f3785fa83dc98abd0c27bc72fa7d6",
+    "processing": "Single-source PCM mono 22050 Hz, normalized in prior version; reused unchanged; no joins, padding, looping or time stretching"
+  }
+]

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<Preferences xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Muted>false</Muted>
+  <VoiceEnabled>true</VoiceEnabled>
+  <ReducedMotion>false</ReducedMotion>
+  <Volume>30</Volume>
+  <Size>1</Size>
+  <ScreenName />
+  <CharacterX>0.8678533</CharacterX>
+  <CharacterY>0.8946302</CharacterY>
+  <SeenWelcome>true</SeenWelcome>
+  <HoopEnabled>true</HoopEnabled>
+  <CompactScore>false</CompactScore>
+  <HoopX>0.8883041</HoopX>
+  <HoopY>0.2540193</HoopY>
+  <VoiceIntensity>1</VoiceIntensity>
+  <StartupTalent>true</StartupTalent>
+  <ResultTalent>true</ResultTalent>
+  <DisabledVoices />
+  <FavoriteVoices />
+</Preferences>
